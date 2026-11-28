@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "vhUpfn47gBk",
+          "videoId": "d7iPtOTysW0",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "DF5HDC0E7jo",
+          "videoId": "FP8E93UyAwg",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "yeIWlniTvZM",
+          "videoId": "foMeyzgiYBA",
           "online": true
         },
         {
@@ -131,8 +131,8 @@
         {
           "nome": "Vasco da Gama",
           "url": "https://www.youtube.com/@vascodagama2108/live",
-          "videoId": "knHtIKw5lus",
-          "online": false
+          "videoId": "UwdfUJAlsbA",
+          "online": true
         },
         {
           "nome": "Ninja Warrior AU",
@@ -143,8 +143,8 @@
         {
           "nome": "Palmeiras",
           "url": "https://www.youtube.com/@Palmeiras/live",
-          "videoId": "HpCbISlY-fg",
-          "online": false
+          "videoId": "sVzurqeheBU",
+          "online": true
         },
         {
           "nome": "X Sports Brasil",
@@ -207,7 +207,7 @@
         {
           "nome": "Live Cam Natal",
           "url": "https://www.youtube.com/@LiveCamNatal/live",
-          "videoId": "s1M-3FQPQWk",
+          "videoId": "9tTthlytbBY",
           "online": true
         },
         {
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "S1t6uaj82lY",
+          "videoId": "HKkhSAYELvM",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "HKkhSAYELvM",
+          "videoId": "S1t6uaj82lY",
           "online": true
         },
         {
@@ -272,8 +272,8 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "8raeAKWAxjs",
-          "online": false
+          "videoId": "fBngD-d8YNE",
+          "online": true
         },
         {
           "nome": "TV Ponta Negra RN",
@@ -348,7 +348,7 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "g2EoALwg1BY",
+          "videoId": "cOLV0QJwsZ0",
           "online": true
         },
         {
