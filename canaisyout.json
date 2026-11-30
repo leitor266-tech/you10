@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "hXxROKYuj6Y",
+          "videoId": "gYaiZkJEvNc",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "asg0RG6Zy-0",
+          "videoId": "BX8qKOgH6J8",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "Z5E2-MgYNvI",
+          "videoId": "xzedzE-5WT0",
           "online": true
         },
         {
@@ -79,7 +79,7 @@
           "nome": "Batalha da Aldeia",
           "url": "https://www.youtube.com/@BatalhaDaAldeia/live",
           "videoId": "bSZhLhejoeQ",
-          "online": true
+          "online": false
         },
         {
           "nome": "Animal Planet Brasil",
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "S1t6uaj82lY",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "S1t6uaj82lY",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
@@ -296,8 +296,8 @@
         {
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
-          "videoId": "JKDl_FEMbBM",
-          "online": false
+          "videoId": "yuioddBb_6g",
+          "online": true
         },
         {
           "nome": "Gazeta do Povo",
@@ -366,8 +366,8 @@
         {
           "nome": "SWAT em Português",
           "url": "https://www.youtube.com/@SWATEmPortugues/live",
-          "videoId": "0oDKfie5xZo",
-          "online": false
+          "videoId": "H_2Y3WoiIwA",
+          "online": true
         }
       ]
     }
