@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "2VHYRUWimMQ",
+          "videoId": "RCA5Psn7jzg",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "_S0LwUXz_Ak",
+          "videoId": "FJeQgI187TM",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "7XAu6wJEhkY",
+          "videoId": "6scZOMPkOyU",
           "online": true
         },
         {
@@ -114,7 +114,7 @@
           "nome": "ESPN Brasil",
           "url": "https://www.youtube.com/@espnbrasil/live",
           "videoId": "sk4HGprI0rk",
-          "online": true
+          "online": false
         },
         {
           "nome": "CazéTV",
@@ -231,7 +231,7 @@
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "b2TVbZ4jZBc",
+          "videoId": "S1t6uaj82lY",
           "online": true
         },
         {
@@ -273,18 +273,18 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "wk8W4AVEboE",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
           "videoId": "BPWwiVaZWiw",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "HVrLaV6dZUw",
+          "videoId": "hQkYA_suoIo",
           "online": true
         },
         {
@@ -296,14 +296,14 @@
         {
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
-          "videoId": "R0ShS9j2jHg",
+          "videoId": "KAWMCj5GHIo",
           "online": true
         },
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "vnIBCd_QceM",
-          "online": false
+          "videoId": "4eTpyAKauwo",
+          "online": true
         }
       ]
     },
@@ -348,8 +348,8 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "gCt1xJWQ6j0",
-          "online": false
+          "videoId": "FqlRCWoYcBM",
+          "online": true
         },
         {
           "nome": "Boomerang UK",
