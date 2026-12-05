@@ -30,13 +30,13 @@
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "Dpc3Jvn2qMg",
+          "videoId": "49kNr9maX1w",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "rq9TzfZNf-A",
+          "videoId": "ba0hx4lkXf8",
           "online": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "nome": "Nat Geo Animals",
           "url": "https://www.youtube.com/@NatGeoAnimals/live",
-          "videoId": "Qp2BQr6BaPk",
+          "videoId": "JEvAKgSY3II",
           "online": true
         },
         {
@@ -173,7 +173,7 @@
         {
           "nome": "Boxing Mates",
           "url": "https://www.youtube.com/@BoxingMates1/live",
-          "videoId": "CeI_65aLq-8",
+          "videoId": "Yz05zU_0Rbc",
           "online": true
         },
         {
@@ -196,7 +196,7 @@
         {
           "nome": "Planetshakers",
           "url": "https://www.youtube.com/@planetshakerstv/live",
-          "videoId": "ovTG6AAnMzA",
+          "videoId": "5rvXIlwLlMg",
           "online": true
         }
       ]
@@ -207,7 +207,7 @@
         {
           "nome": "Live Cam Natal",
           "url": "https://www.youtube.com/@LiveCamNatal/live",
-          "videoId": "s1M-3FQPQWk",
+          "videoId": "9tTthlytbBY",
           "online": true
         },
         {
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "JxN06DJgRaw",
+          "videoId": "Yt9oJDH222s",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "JxN06DJgRaw",
+          "videoId": "Yt9oJDH222s",
           "online": true
         },
         {
@@ -279,13 +279,13 @@
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
           "videoId": "V4Sw690gqtA",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
           "videoId": "-SqTN13sKHk",
-          "online": true
+          "online": false
         },
         {
           "nome": "G1 Globo",
