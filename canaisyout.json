@@ -30,13 +30,13 @@
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "49kNr9maX1w",
+          "videoId": "Jg7tilaY7Fg",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "ba0hx4lkXf8",
+          "videoId": "KGQZAMb4g1o",
           "online": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "nome": "Nat Geo Animals",
           "url": "https://www.youtube.com/@NatGeoAnimals/live",
-          "videoId": "JEvAKgSY3II",
+          "videoId": "Qp2BQr6BaPk",
           "online": true
         },
         {
@@ -143,8 +143,8 @@
         {
           "nome": "Palmeiras",
           "url": "https://www.youtube.com/@Palmeiras/live",
-          "videoId": "hKpoCt0RqAs",
-          "online": false
+          "videoId": "-mSAOdbv7GA",
+          "online": true
         },
         {
           "nome": "X Sports Brasil",
@@ -155,8 +155,8 @@
         {
           "nome": "Canal GOAT",
           "url": "https://www.youtube.com/@canalgoatbr/live",
-          "videoId": "08KGIKiujSI",
-          "online": false
+          "videoId": "JYozv28hNOI",
+          "online": true
         },
         {
           "nome": "TNT Sports Brasil",
@@ -207,13 +207,13 @@
         {
           "nome": "Live Cam Natal",
           "url": "https://www.youtube.com/@LiveCamNatal/live",
-          "videoId": "9tTthlytbBY",
+          "videoId": "s1M-3FQPQWk",
           "online": true
         },
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "JxN06DJgRaw",
+          "videoId": "Yt9oJDH222s",
           "online": true
         },
         {
@@ -225,7 +225,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Yt9oJDH222s",
+          "videoId": "WyGD0m0bza0",
           "online": true
         },
         {
@@ -272,8 +272,8 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "xfla6F1xpdo",
-          "online": false
+          "videoId": "TYlmLjyGSGg",
+          "online": true
         },
         {
           "nome": "TV Ponta Negra RN",
@@ -349,7 +349,7 @@
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
           "videoId": "XW1YgwSGqOk",
-          "online": true
+          "online": false
         },
         {
           "nome": "Boomerang UK",
