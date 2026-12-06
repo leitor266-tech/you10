@@ -31,13 +31,13 @@
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
           "videoId": "Jg7tilaY7Fg",
-          "online": true
+          "online": false
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "KGQZAMb4g1o",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
@@ -78,8 +78,8 @@
         {
           "nome": "Batalha da Aldeia",
           "url": "https://www.youtube.com/@BatalhaDaAldeia/live",
-          "videoId": "bSZhLhejoeQ",
-          "online": false
+          "videoId": "GC_ql-ytghE",
+          "online": true
         },
         {
           "nome": "Animal Planet Brasil",
@@ -144,7 +144,7 @@
           "nome": "Palmeiras",
           "url": "https://www.youtube.com/@Palmeiras/live",
           "videoId": "-mSAOdbv7GA",
-          "online": true
+          "online": false
         },
         {
           "nome": "X Sports Brasil",
@@ -156,7 +156,7 @@
           "nome": "Canal GOAT",
           "url": "https://www.youtube.com/@canalgoatbr/live",
           "videoId": "JYozv28hNOI",
-          "online": true
+          "online": false
         },
         {
           "nome": "TNT Sports Brasil",
@@ -273,7 +273,7 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "TYlmLjyGSGg",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
