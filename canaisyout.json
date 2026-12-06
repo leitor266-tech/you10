@@ -30,14 +30,14 @@
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "Jg7tilaY7Fg",
-          "online": false
+          "videoId": "jXvBJHx9XD8",
+          "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "KGQZAMb4g1o",
-          "online": false
+          "videoId": "qDaUlaPXiBE",
+          "online": true
         },
         {
           "nome": "Food Network Brasil",
@@ -54,7 +54,7 @@
         {
           "nome": "Nat Geo Animals",
           "url": "https://www.youtube.com/@NatGeoAnimals/live",
-          "videoId": "Qp2BQr6BaPk",
+          "videoId": "JEvAKgSY3II",
           "online": true
         },
         {
@@ -79,7 +79,7 @@
           "nome": "Batalha da Aldeia",
           "url": "https://www.youtube.com/@BatalhaDaAldeia/live",
           "videoId": "GC_ql-ytghE",
-          "online": true
+          "online": false
         },
         {
           "nome": "Animal Planet Brasil",
@@ -173,7 +173,7 @@
         {
           "nome": "Boxing Mates",
           "url": "https://www.youtube.com/@BoxingMates1/live",
-          "videoId": "Yz05zU_0Rbc",
+          "videoId": "CeI_65aLq-8",
           "online": true
         },
         {
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Yt9oJDH222s",
+          "videoId": "JxN06DJgRaw",
           "online": true
         },
         {
@@ -225,7 +225,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "WyGD0m0bza0",
+          "videoId": "Yt9oJDH222s",
           "online": true
         },
         {
@@ -348,8 +348,8 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "XW1YgwSGqOk",
-          "online": false
+          "videoId": "cdpOo-VPl3M",
+          "online": true
         },
         {
           "nome": "Boomerang UK",
