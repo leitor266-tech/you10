@@ -25,19 +25,19 @@
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
           "videoId": "pj5ad7nRJpA",
-          "online": true
+          "online": false
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
           "videoId": "v0LHIGpPyCE",
-          "online": true
+          "online": false
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "sMSJTb099WQ",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
@@ -144,19 +144,19 @@
           "nome": "Palmeiras",
           "url": "https://www.youtube.com/@Palmeiras/live",
           "videoId": "WZ4maNEatHg",
-          "online": true
+          "online": false
         },
         {
           "nome": "X Sports Brasil",
           "url": "https://www.youtube.com/@xsports.brasil/live",
           "videoId": "dJ0vNhI5U7A",
-          "online": true
+          "online": false
         },
         {
           "nome": "Canal GOAT",
           "url": "https://www.youtube.com/@canalgoatbr/live",
           "videoId": "TFwhK2dR7b4",
-          "online": true
+          "online": false
         },
         {
           "nome": "TNT Sports Brasil",
