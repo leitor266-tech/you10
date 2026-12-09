@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "emFJeCObXuc",
+          "videoId": "eTz4XgOQaAE",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "dRtfx9S3WQQ",
+          "videoId": "da05LvfMMnE",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "8bGEZiVrCYU",
+          "videoId": "imbDSDcsBFQ",
           "online": true
         },
         {
@@ -101,8 +101,8 @@
         {
           "nome": "GE TV",
           "url": "https://www.youtube.com/@getv/live",
-          "videoId": "kFLyuc33gn0",
-          "online": false
+          "videoId": "nouWm_wF8RM",
+          "online": true
         },
         {
           "nome": "SportyNet Brasil",
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "JxN06DJgRaw",
+          "videoId": "Yt9oJDH222s",
           "online": true
         },
         {
@@ -231,7 +231,7 @@
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Yt9oJDH222s",
+          "videoId": "JxN06DJgRaw",
           "online": true
         },
         {
@@ -273,7 +273,7 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "orSYON-I_Ag",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
@@ -303,7 +303,7 @@
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
           "videoId": "XSV-cmkv0VA",
-          "online": true
+          "online": false
         }
       ]
     },
@@ -354,7 +354,7 @@
         {
           "nome": "Boomerang UK",
           "url": "https://www.youtube.com/@BoomerangUK/live",
-          "videoId": "ALGbqW-tUAQ",
+          "videoId": "90kaC8Kbw0k",
           "online": true
         },
         {
