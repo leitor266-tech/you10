@@ -12,7 +12,7 @@
         {
           "nome": "STF Oficial",
           "url": "https://www.youtube.com/@STF_oficial/live",
-          "videoId": "kCyGQEcQv6c",
+          "videoId": "XfwDB9udBLw",
           "online": true
         },
         {
@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "eTz4XgOQaAE",
+          "videoId": "ALO5l6bc70w",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "da05LvfMMnE",
+          "videoId": "-YaYVRYSkgM",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "imbDSDcsBFQ",
+          "videoId": "fH0uNwEa5dM",
           "online": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "nome": "Nat Geo Animals",
           "url": "https://www.youtube.com/@NatGeoAnimals/live",
-          "videoId": "Qp2BQr6BaPk",
+          "videoId": "JEvAKgSY3II",
           "online": true
         },
         {
@@ -102,7 +102,7 @@
           "nome": "GE TV",
           "url": "https://www.youtube.com/@getv/live",
           "videoId": "nouWm_wF8RM",
-          "online": true
+          "online": false
         },
         {
           "nome": "SportyNet Brasil",
@@ -143,8 +143,8 @@
         {
           "nome": "Palmeiras",
           "url": "https://www.youtube.com/@Palmeiras/live",
-          "videoId": "WZ4maNEatHg",
-          "online": false
+          "videoId": "TCwQtYnhKkw",
+          "online": true
         },
         {
           "nome": "X Sports Brasil",
@@ -173,7 +173,7 @@
         {
           "nome": "Boxing Mates",
           "url": "https://www.youtube.com/@BoxingMates1/live",
-          "videoId": "Yz05zU_0Rbc",
+          "videoId": "CeI_65aLq-8",
           "online": true
         },
         {
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Yt9oJDH222s",
+          "videoId": "JxN06DJgRaw",
           "online": true
         },
         {
@@ -225,7 +225,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Yt9oJDH222s",
+          "videoId": "JxN06DJgRaw",
           "online": true
         },
         {
@@ -272,8 +272,8 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "orSYON-I_Ag",
-          "online": false
+          "videoId": "Aj5jFo5JdXA",
+          "online": true
         },
         {
           "nome": "TV Ponta Negra RN",
@@ -284,8 +284,8 @@
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "Vqwo16j14Yo",
-          "online": false
+          "videoId": "x_Y9tr2be4s",
+          "online": true
         },
         {
           "nome": "G1 Globo",
@@ -302,8 +302,8 @@
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "XSV-cmkv0VA",
-          "online": false
+          "videoId": "E7JFzGLJkRI",
+          "online": true
         }
       ]
     },
@@ -348,7 +348,7 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "-D7Yaybk4mo",
+          "videoId": "cPnVbf4Wlfk",
           "online": true
         },
         {
@@ -367,7 +367,7 @@
           "nome": "SWAT em Português",
           "url": "https://www.youtube.com/@SWATEmPortugues/live",
           "videoId": "AKw2JAn6VDU",
-          "online": true
+          "online": false
         }
       ]
     }
