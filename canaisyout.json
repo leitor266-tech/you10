@@ -19,24 +19,24 @@
           "nome": "Brasil Paralelo",
           "url": "https://www.youtube.com/@brasilparalelo/live",
           "videoId": "4rAgiIdrzGg",
-          "online": true
+          "online": false
         },
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "ExNnyFHMaOw",
+          "videoId": "eTz4XgOQaAE",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "HqrhOR5aeRQ",
+          "videoId": "MmbOdhpu-gE",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "5HufIOh7TZw",
+          "videoId": "2Ky9AdnW3qo",
           "online": true
         },
         {
@@ -150,7 +150,7 @@
           "nome": "X Sports Brasil",
           "url": "https://www.youtube.com/@xsports.brasil/live",
           "videoId": "Eyx12DeB1XI",
-          "online": true
+          "online": false
         },
         {
           "nome": "Canal GOAT",
@@ -196,7 +196,7 @@
         {
           "nome": "Planetshakers",
           "url": "https://www.youtube.com/@planetshakerstv/live",
-          "videoId": "N1SGj_2DPpY",
+          "videoId": "5rvXIlwLlMg",
           "online": true
         }
       ]
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "b2TVbZ4jZBc",
+          "videoId": "2a4risky7Nk",
           "online": true
         },
         {
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "b2TVbZ4jZBc",
+          "videoId": "2a4risky7Nk",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "b2TVbZ4jZBc",
+          "videoId": "2a4risky7Nk",
           "online": true
         },
         {
@@ -273,7 +273,7 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "BOmYc30WCPY",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
