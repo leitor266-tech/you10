@@ -30,13 +30,13 @@
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "MmbOdhpu-gE",
+          "videoId": "93DcvIEHcfI",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "2Ky9AdnW3qo",
+          "videoId": "FPqi9mfTqYw",
           "online": true
         },
         {
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "2a4risky7Nk",
+          "videoId": "iGUzbSdt3Ok",
           "online": true
         },
         {
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "2a4risky7Nk",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "2a4risky7Nk",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
@@ -348,7 +348,7 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "AWLtbOF3V60",
+          "videoId": "RkBIHgLQqPQ",
           "online": true
         },
         {
@@ -366,8 +366,8 @@
         {
           "nome": "SWAT em Português",
           "url": "https://www.youtube.com/@SWATEmPortugues/live",
-          "videoId": "AKw2JAn6VDU",
-          "online": false
+          "videoId": "shTE7nmih-U",
+          "online": true
         }
       ]
     }
