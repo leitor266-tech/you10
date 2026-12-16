@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "ppLfy4eVywo",
+          "videoId": "pF2wpPl7pAM",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "rlRdQHT_i1s",
+          "videoId": "nDkrd8kh0FE",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "L32q32Msk5U",
+          "videoId": "AUxiz6E3fuQ",
           "online": true
         },
         {
@@ -114,7 +114,7 @@
           "nome": "ESPN Brasil",
           "url": "https://www.youtube.com/@espnbrasil/live",
           "videoId": "DuA97CZ8Spo",
-          "online": true
+          "online": false
         },
         {
           "nome": "CazéTV",
@@ -149,8 +149,8 @@
         {
           "nome": "X Sports Brasil",
           "url": "https://www.youtube.com/@xsports.brasil/live",
-          "videoId": "Eyx12DeB1XI",
-          "online": false
+          "videoId": "WvdheGQyNCs",
+          "online": true
         },
         {
           "nome": "Canal GOAT",
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "iGUzbSdt3Ok",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
@@ -272,7 +272,7 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "Q9Auk7pIkSw",
+          "videoId": "YImJis3KjPQ",
           "online": true
         },
         {
@@ -285,13 +285,13 @@
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
           "videoId": "cu4bAU2Z3yU",
-          "online": true
+          "online": false
         },
         {
           "nome": "G1 Globo",
           "url": "https://www.youtube.com/@g1globo/live",
-          "videoId": "nYFmEfRK_iA",
-          "online": false
+          "videoId": "eNBTxEu4uVg",
+          "online": true
         },
         {
           "nome": "96 FM Natal RN",
@@ -302,7 +302,7 @@
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "v21xqaoXPAY",
+          "videoId": "3m_cIcaob18",
           "online": true
         }
       ]
@@ -314,7 +314,7 @@
           "nome": "NetMovies",
           "url": "https://www.youtube.com/@netmovies/live",
           "videoId": "cW6nyZ7abFI",
-          "online": true
+          "online": false
         },
         {
           "nome": "Meu novo brinquedo",
