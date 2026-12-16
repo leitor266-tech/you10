@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "yjUBLcZGQaI",
+          "videoId": "eTz4XgOQaAE",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "uogK57N278A",
+          "videoId": "6bIdVerhZac",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "25E22RLsF0E",
+          "videoId": "sSUpLSjzW1Y",
           "online": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "nome": "Nat Geo Animals",
           "url": "https://www.youtube.com/@NatGeoAnimals/live",
-          "videoId": "MiQe9ob9aDc",
+          "videoId": "JEvAKgSY3II",
           "online": true
         },
         {
@@ -162,7 +162,7 @@
           "nome": "TNT Sports Brasil",
           "url": "https://www.youtube.com/@TNTSportsBR/live",
           "videoId": "MzPbsfCf3C4",
-          "online": true
+          "online": false
         },
         {
           "nome": "Bellator MMA",
@@ -303,7 +303,7 @@
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
           "videoId": "4RAIWpmEAow",
-          "online": true
+          "online": false
         }
       ]
     },
@@ -313,8 +313,8 @@
         {
           "nome": "NetMovies",
           "url": "https://www.youtube.com/@netmovies/live",
-          "videoId": "J8REsVDg2LQ",
-          "online": false
+          "videoId": "cW6nyZ7abFI",
+          "online": true
         },
         {
           "nome": "Meu novo brinquedo",
@@ -348,7 +348,7 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "pTu8Pwf_hD8",
+          "videoId": "6LXfVZm9atg",
           "online": true
         },
         {
@@ -367,7 +367,7 @@
           "nome": "SWAT em Português",
           "url": "https://www.youtube.com/@SWATEmPortugues/live",
           "videoId": "shTE7nmih-U",
-          "online": true
+          "online": false
         }
       ]
     }
