@@ -25,19 +25,19 @@
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
           "videoId": "HBTMVgxuSKM",
-          "online": true
+          "online": false
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
           "videoId": "72kVh7hANZA",
-          "online": true
+          "online": false
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "E_bvl7Wr7FE",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
@@ -120,7 +120,7 @@
           "nome": "CazéTV",
           "url": "https://www.youtube.com/@CazeTV/live",
           "videoId": "6ATJdtaBRYk",
-          "online": true
+          "online": false
         },
         {
           "nome": "CONMEBOL",
