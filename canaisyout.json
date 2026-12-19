@@ -24,13 +24,13 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "eTz4XgOQaAE",
+          "videoId": "X0q6l_sHd-Q",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "93-izn9JUbc",
+          "videoId": "lFkrDM3B9UE",
           "online": true
         },
         {
@@ -349,7 +349,7 @@
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
           "videoId": "k9VwHW28Omg",
-          "online": true
+          "online": false
         },
         {
           "nome": "Boomerang UK",
