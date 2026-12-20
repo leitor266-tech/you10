@@ -31,13 +31,13 @@
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
           "videoId": "dvilXWWOhbI",
-          "online": true
+          "online": false
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "Xpd4uGS3Mk8",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
