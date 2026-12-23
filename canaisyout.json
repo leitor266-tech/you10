@@ -25,19 +25,19 @@
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
           "videoId": "Y8ls0mjzVUI",
-          "online": true
+          "online": false
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
           "videoId": "0gN3O9WGvfg",
-          "online": true
+          "online": false
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "v4UhcCmm_M0",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
@@ -361,7 +361,7 @@
           "nome": "Três Espiãs Demais em Português",
           "url": "https://www.youtube.com/@TresEspiasDemaisPortugues/live",
           "videoId": "QdS8a_zUuk0",
-          "online": true
+          "online": false
         },
         {
           "nome": "SWAT em Português",
