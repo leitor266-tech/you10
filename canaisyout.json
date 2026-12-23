@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "gMyKJJXCEzw",
+          "videoId": "t2VDtJIxLao",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "QNtKIyfFVm8",
+          "videoId": "b7q4uY7C0O4",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "hMBJuv28f5M",
+          "videoId": "pQs03jGRxEk",
           "online": true
         },
         {
@@ -225,7 +225,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "OX2_9nDKZ74",
+          "videoId": "iGUzbSdt3Ok",
           "online": true
         },
         {
@@ -272,19 +272,19 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "s_vr6_QJvjE",
-          "online": false
+          "videoId": "ga9jYTJvfz8",
+          "online": true
         },
         {
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
           "videoId": "LNJUSN8jmto",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "Efwux0hcwF8",
+          "videoId": "T_hJQ2-EdRw",
           "online": true
         },
         {
@@ -297,12 +297,12 @@
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
           "videoId": "ALxVDEtxacg",
-          "online": true
+          "online": false
         },
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "Nz1vXfcOPp4",
+          "videoId": "H0MfjvRqGjw",
           "online": true
         }
       ]
@@ -348,7 +348,7 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "BSdTjsZB9Gk",
+          "videoId": "uYqZu3BKUDY",
           "online": true
         },
         {
