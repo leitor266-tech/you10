@@ -24,20 +24,20 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "Y8ls0mjzVUI",
-          "online": false
+          "videoId": "gMyKJJXCEzw",
+          "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "0gN3O9WGvfg",
-          "online": false
+          "videoId": "QNtKIyfFVm8",
+          "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "v4UhcCmm_M0",
-          "online": false
+          "videoId": "hMBJuv28f5M",
+          "online": true
         },
         {
           "nome": "Food Network Brasil",
@@ -278,14 +278,14 @@
         {
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
-          "videoId": "Bi8EoLye4ic",
-          "online": false
+          "videoId": "LNJUSN8jmto",
+          "online": true
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "Nd_-e30rMRA",
-          "online": false
+          "videoId": "Efwux0hcwF8",
+          "online": true
         },
         {
           "nome": "G1 Globo",
@@ -296,14 +296,14 @@
         {
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
-          "videoId": "nsW-VkDg28E",
-          "online": false
+          "videoId": "ALxVDEtxacg",
+          "online": true
         },
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "vsuGNa3ZTVc",
-          "online": false
+          "videoId": "Nz1vXfcOPp4",
+          "online": true
         }
       ]
     },
@@ -360,8 +360,8 @@
         {
           "nome": "Três Espiãs Demais em Português",
           "url": "https://www.youtube.com/@TresEspiasDemaisPortugues/live",
-          "videoId": "QdS8a_zUuk0",
-          "online": false
+          "videoId": "UeMtFJb8HPs",
+          "online": true
         },
         {
           "nome": "SWAT em Português",
