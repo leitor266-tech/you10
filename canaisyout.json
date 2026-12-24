@@ -24,20 +24,20 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "eTz4XgOQaAE",
+          "videoId": "ooOaFryZpDM",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "a0FbCOJHEZw",
+          "videoId": "dzj8YPdF21Q",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "guvu-eSVPfE",
-          "online": false
+          "videoId": "f0hCiiB4EG8",
+          "online": true
         },
         {
           "nome": "Food Network Brasil",
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "OX2_9nDKZ74",
+          "videoId": "iGUzbSdt3Ok",
           "online": true
         },
         {
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "iGUzbSdt3Ok",
+          "videoId": "Sg-USo5UUew",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "OX2_9nDKZ74",
+          "videoId": "Sg-USo5UUew",
           "online": true
         },
         {
@@ -273,7 +273,7 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "ga9jYTJvfz8",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
