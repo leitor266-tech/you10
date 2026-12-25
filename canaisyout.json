@@ -25,19 +25,19 @@
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
           "videoId": "m1QVB5Eizfk",
-          "online": true
+          "online": false
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "no5yQEeF6Pg",
+          "videoId": "rcdfm6bnMdQ",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "1aBrSwpOXbM",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
@@ -232,7 +232,7 @@
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
           "videoId": "iGUzbSdt3Ok",
-          "online": true
+          "online": false
         },
         {
           "nome": "Câmera 01",
