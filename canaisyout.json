@@ -25,19 +25,19 @@
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
           "videoId": "ZOfLr3PhYXA",
-          "online": true
+          "online": false
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "GWgf7CW42ZM",
+          "videoId": "doP9jTP6kzo",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "HuDa3NLV3FY",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
@@ -196,7 +196,7 @@
         {
           "nome": "Planetshakers",
           "url": "https://www.youtube.com/@planetshakerstv/live",
-          "videoId": "77A0jArStH0",
+          "videoId": "PzTY_adSmfE",
           "online": true
         }
       ]
@@ -273,7 +273,7 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "Rx6_474Zt3g",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
