@@ -24,20 +24,20 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "ASXB5zauMJw",
+          "videoId": "1H3Jy3T8ngE",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "H4UMEu61Vjo",
+          "videoId": "HoHif3osUJQ",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
           "videoId": "cPb-wPHFgAA",
-          "online": true
+          "online": false
         },
         {
           "nome": "Food Network Brasil",
