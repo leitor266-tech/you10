@@ -24,20 +24,20 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "1H3Jy3T8ngE",
-          "online": false
+          "videoId": "_PCmZFxlqP4",
+          "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "HoHif3osUJQ",
-          "online": false
+          "videoId": "2XfUZgVdWDY",
+          "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "cPb-wPHFgAA",
-          "online": false
+          "videoId": "biGA1jFOPbk",
+          "online": true
         },
         {
           "nome": "Food Network Brasil",
@@ -225,13 +225,13 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "2a4risky7Nk",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "b2TVbZ4jZBc",
+          "videoId": "2a4risky7Nk",
           "online": true
         },
         {
@@ -278,14 +278,14 @@
         {
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
-          "videoId": "gC6MEhr76Ro",
-          "online": false
+          "videoId": "z5NlwfM4RFM",
+          "online": true
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "xXvApcuQMag",
-          "online": false
+          "videoId": "APq1yBwAsac",
+          "online": true
         },
         {
           "nome": "G1 Globo",
@@ -296,14 +296,14 @@
         {
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
-          "videoId": "ALxVDEtxacg",
-          "online": false
+          "videoId": "DXJYG4-KC68",
+          "online": true
         },
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "H0MfjvRqGjw",
-          "online": false
+          "videoId": "-On5c8FXocw",
+          "online": true
         }
       ]
     },
