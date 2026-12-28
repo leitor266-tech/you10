@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "_PCmZFxlqP4",
+          "videoId": "AEQ_PB9-Iak",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "2XfUZgVdWDY",
+          "videoId": "6cXx6gHGEhA",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "biGA1jFOPbk",
+          "videoId": "p_0l1m4Bb1k",
           "online": true
         },
         {
@@ -113,8 +113,8 @@
         {
           "nome": "ESPN Brasil",
           "url": "https://www.youtube.com/@espnbrasil/live",
-          "videoId": "DuA97CZ8Spo",
-          "online": false
+          "videoId": "bNESGpbPPyw",
+          "online": true
         },
         {
           "nome": "CazéTV",
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "2a4risky7Nk",
+          "videoId": "wYTUpRjSDEI",
           "online": true
         },
         {
@@ -231,7 +231,7 @@
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "2a4risky7Nk",
+          "videoId": "wYTUpRjSDEI",
           "online": true
         },
         {
@@ -272,19 +272,19 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "Rx6_474Zt3g",
-          "online": false
+          "videoId": "ipSdjjSY3LU",
+          "online": true
         },
         {
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
           "videoId": "z5NlwfM4RFM",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "APq1yBwAsac",
+          "videoId": "muItZjizDvs",
           "online": true
         },
         {
@@ -296,14 +296,14 @@
         {
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
-          "videoId": "DXJYG4-KC68",
+          "videoId": "92DSCXkgD-s",
           "online": true
         },
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
           "videoId": "-On5c8FXocw",
-          "online": true
+          "online": false
         }
       ]
     },
@@ -348,7 +348,7 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "tYh7BFV5FAo",
+          "videoId": "U1mE2nBf1vw",
           "online": true
         },
         {
@@ -366,8 +366,8 @@
         {
           "nome": "SWAT em Português",
           "url": "https://www.youtube.com/@SWATEmPortugues/live",
-          "videoId": "shTE7nmih-U",
-          "online": false
+          "videoId": "DaAt57iUp7A",
+          "online": true
         }
       ]
     }
