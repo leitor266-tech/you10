@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "-ScSSaLtsjQ",
+          "videoId": "MRgABd_MLrw",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "3A67H68lV_Q",
+          "videoId": "9Vvs1R9SAlM",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "KhOVGQikvp8",
+          "videoId": "sHXjndiJ6AU",
           "online": true
         },
         {
@@ -207,13 +207,13 @@
         {
           "nome": "Live Cam Natal",
           "url": "https://www.youtube.com/@LiveCamNatal/live",
-          "videoId": "jKzxWzCk8F0",
+          "videoId": "K1gnATAVXxw",
           "online": true
         },
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "wYTUpRjSDEI",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
@@ -272,8 +272,8 @@
         {
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
-          "videoId": "ipSdjjSY3LU",
-          "online": false
+          "videoId": "bLxXZW7-eII",
+          "online": true
         },
         {
           "nome": "TV Ponta Negra RN",
@@ -285,7 +285,7 @@
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
           "videoId": "Yj6K-hu7N0M",
-          "online": true
+          "online": false
         },
         {
           "nome": "G1 Globo",
@@ -302,7 +302,7 @@
         {
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
-          "videoId": "bMC5iN2Wi3k",
+          "videoId": "aBecUJIaDcc",
           "online": true
         }
       ]
@@ -313,8 +313,8 @@
         {
           "nome": "NetMovies",
           "url": "https://www.youtube.com/@netmovies/live",
-          "videoId": "cW6nyZ7abFI",
-          "online": false
+          "videoId": "CratwO-cS2o",
+          "online": true
         },
         {
           "nome": "Meu novo brinquedo",
@@ -348,19 +348,19 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "U1mE2nBf1vw",
+          "videoId": "-UQb6sFa9zA",
           "online": true
         },
         {
           "nome": "Boomerang UK",
           "url": "https://www.youtube.com/@BoomerangUK/live",
-          "videoId": "ALGbqW-tUAQ",
+          "videoId": "3GKlKy0Vilg",
           "online": true
         },
         {
           "nome": "Três Espiãs Demais em Português",
           "url": "https://www.youtube.com/@TresEspiasDemaisPortugues/live",
-          "videoId": "UeMtFJb8HPs",
+          "videoId": "BjP6esl4v-I",
           "online": true
         },
         {
