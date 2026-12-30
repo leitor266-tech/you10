@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "aB6TbtLhmeA",
+          "videoId": "mGdzkGr8TA4",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "90Y1XrcwDVw",
+          "videoId": "vKQt9vBwdz0",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "5FHLp45iXGs",
+          "videoId": "5x9MpDp2nQI",
           "online": true
         },
         {
@@ -102,7 +102,7 @@
           "nome": "GE TV",
           "url": "https://www.youtube.com/@getv/live",
           "videoId": "FUQPc3iiO58",
-          "online": true
+          "online": false
         },
         {
           "nome": "SportyNet Brasil",
@@ -114,7 +114,7 @@
           "nome": "ESPN Brasil",
           "url": "https://www.youtube.com/@espnbrasil/live",
           "videoId": "rgFcVpTDPQo",
-          "online": true
+          "online": false
         },
         {
           "nome": "CazéTV",
@@ -173,7 +173,7 @@
         {
           "nome": "Boxing Mates",
           "url": "https://www.youtube.com/@BoxingMates1/live",
-          "videoId": "CeI_65aLq-8",
+          "videoId": "Yz05zU_0Rbc",
           "online": true
         },
         {
@@ -196,7 +196,7 @@
         {
           "nome": "Planetshakers",
           "url": "https://www.youtube.com/@planetshakerstv/live",
-          "videoId": "77A0jArStH0",
+          "videoId": "PzTY_adSmfE",
           "online": true
         }
       ]
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Sg-USo5UUew",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
@@ -279,12 +279,12 @@
           "nome": "TV Ponta Negra RN",
           "url": "https://www.youtube.com/@tvpontanegrarn/live",
           "videoId": "g60cpKN8Fko",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
-          "videoId": "MNK1tpW6Wq4",
+          "videoId": "OCODMEb95xY",
           "online": true
         },
         {
@@ -296,7 +296,7 @@
         {
           "nome": "96 FM Natal RN",
           "url": "https://www.youtube.com/@96fmnatalrn/live",
-          "videoId": "W_QBgDnck50",
+          "videoId": "hE3r8vy0CtM",
           "online": true
         },
         {
