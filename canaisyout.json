@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "MRgABd_MLrw",
+          "videoId": "hFVL1Zppyow",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
           "videoId": "9Vvs1R9SAlM",
-          "online": true
+          "online": false
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "sHXjndiJ6AU",
+          "videoId": "ETaxvL-5VxA",
           "online": true
         },
         {
@@ -207,7 +207,7 @@
         {
           "nome": "Live Cam Natal",
           "url": "https://www.youtube.com/@LiveCamNatal/live",
-          "videoId": "K1gnATAVXxw",
+          "videoId": "qwhJUw_gOFw",
           "online": true
         },
         {
@@ -303,7 +303,7 @@
           "nome": "Gazeta do Povo",
           "url": "https://www.youtube.com/@gazetadopovo/live",
           "videoId": "aBecUJIaDcc",
-          "online": true
+          "online": false
         }
       ]
     },
