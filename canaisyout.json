@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "mGdzkGr8TA4",
-          "online": false
+          "videoId": "ivBtf7LA4Mc",
+          "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "vKQt9vBwdz0",
-          "online": false
+          "videoId": "uXaYmIeBn98",
+          "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "cTiYS0sQTRM",
+          "videoId": "QXH__xUHj1c",
           "online": true
         },
         {
@@ -213,7 +213,7 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "b2TVbZ4jZBc",
+          "videoId": "Sg-USo5UUew",
           "online": true
         },
         {
@@ -273,7 +273,7 @@
           "nome": "Domingo Espetacular",
           "url": "https://www.youtube.com/@domingoespetacular/live",
           "videoId": "1U_ycra4bGw",
-          "online": true
+          "online": false
         },
         {
           "nome": "TV Ponta Negra RN",
