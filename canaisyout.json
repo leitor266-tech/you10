@@ -24,20 +24,20 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "AxNzr2rmvgE",
-          "online": false
+          "videoId": "4ylVZFKJTng",
+          "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "woaJmLHMBOM",
-          "online": false
+          "videoId": "mgBX-3W1iXw",
+          "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "meia87QeoQk",
-          "online": false
+          "videoId": "U7W1i1uKNz8",
+          "online": true
         },
         {
           "nome": "Food Network Brasil",
@@ -196,7 +196,7 @@
         {
           "nome": "Planetshakers",
           "url": "https://www.youtube.com/@planetshakerstv/live",
-          "videoId": "77A0jArStH0",
+          "videoId": "PzTY_adSmfE",
           "online": true
         }
       ]
@@ -213,8 +213,8 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Sg-USo5UUew",
-          "online": false
+          "videoId": "8HkT3MDGMZM",
+          "online": true
         },
         {
           "nome": "FVF Drone Alto",
@@ -225,14 +225,14 @@
         {
           "nome": "FVF Drone",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Sg-USo5UUew",
-          "online": false
+          "videoId": "8HkT3MDGMZM",
+          "online": true
         },
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "Sg-USo5UUew",
-          "online": false
+          "videoId": "8HkT3MDGMZM",
+          "online": true
         },
         {
           "nome": "Câmera 01",
