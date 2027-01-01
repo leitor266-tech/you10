@@ -24,19 +24,19 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "3K6GStXRVCo",
+          "videoId": "30DRdKLY1Jg",
           "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "j7VHgednlKE",
+          "videoId": "ymlBu7EmYuM",
           "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "OXhrfea9Dy4",
+          "videoId": "Xk4XVM8gO7w",
           "online": true
         },
         {
@@ -285,7 +285,7 @@
           "nome": "TV Tropical RN",
           "url": "https://www.youtube.com/@TVTropicalRN/live",
           "videoId": "hOK7YpRXuAk",
-          "online": true
+          "online": false
         },
         {
           "nome": "G1 Globo",
