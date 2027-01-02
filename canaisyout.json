@@ -24,20 +24,20 @@
         {
           "nome": "Jovem Pan News",
           "url": "https://www.youtube.com/@jovempannews/live",
-          "videoId": "30DRdKLY1Jg",
-          "online": false
+          "videoId": "yo9bzoqx5rs",
+          "online": true
         },
         {
           "nome": "CNN Brasil",
           "url": "https://www.youtube.com/@CNNbrasil/live",
-          "videoId": "ymlBu7EmYuM",
-          "online": false
+          "videoId": "ot1fZdApEPo",
+          "online": true
         },
         {
           "nome": "SBT News",
           "url": "https://www.youtube.com/@SBTNews/live",
-          "videoId": "Xk4XVM8gO7w",
-          "online": false
+          "videoId": "ohUzzBnteZk",
+          "online": true
         },
         {
           "nome": "Food Network Brasil",
@@ -231,7 +231,7 @@
         {
           "nome": "Mario negocio",
           "url": "https://www.youtube.com/@fvfdrone/live",
-          "videoId": "8HkT3MDGMZM",
+          "videoId": "b2TVbZ4jZBc",
           "online": true
         },
         {
@@ -348,8 +348,8 @@
         {
           "nome": "PJ Masks em Português",
           "url": "https://www.youtube.com/@PJMasksemPortugues/live",
-          "videoId": "oAgd9ndHE4w",
-          "online": false
+          "videoId": "ocVIoHb4mxI",
+          "online": true
         },
         {
           "nome": "Boomerang UK",
@@ -360,7 +360,7 @@
         {
           "nome": "Três Espiãs Demais em Português",
           "url": "https://www.youtube.com/@TresEspiasDemaisPortugues/live",
-          "videoId": "BjP6esl4v-I",
+          "videoId": "aXIMAfpzC1Q",
           "online": true
         },
         {
